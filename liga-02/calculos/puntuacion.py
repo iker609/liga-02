@@ -3,7 +3,7 @@ import math
 #Constantes para poder calcular las puntuaciones
 VICTORIA: Final[str] = "V"
 EMPATE: Final[str] = "E"
-DERROTA: Final[STR] = "D"
+DERROTA: Final[str] = "D"
 PUNTOS_VICTORIA: Final[int] = 3
 PUNTOS_EMPATE: Final[int] = 1
 PUNTOS_DERROTA: Final[int] = 0
@@ -39,7 +39,7 @@ def porcentaje(parte: int, total: int) -> float:
 def victorias_necesarias(puntos: int, objetivo: int) -> int:
     """DEvuelve cuantas victorias faltan para el objetivo, si es 0 ya ha llegado"""
     faltanVictorias = objetivo - puntos
-    if faltan <= 0:
+    if faltanVictorias <= 0:
         return 0
     return math.ceil(faltanVictorias/ PUNTOS_VICTORIA)
 
